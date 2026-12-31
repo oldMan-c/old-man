@@ -10,7 +10,19 @@
 
 [Installation](#installation) · [Examples](#examples) · [Results](#results) · [Read the skill](SKILL.md)
 
+[Português](README.pt-BR.md) · [More examples](examples/README.md) · [Benchmark](benchmarks/README.md) · [Changelog](CHANGELOG.md) · [MIT License](LICENSE)
+
 </div>
+
+**Without old-man**
+
+![A greeting and the full calculation](assets/without-old-man.png)
+
+**With old-man**
+
+![A direct reply of 40](assets/with-old-man.png)
+
+_Style example only. The first question includes a label._
 
 ## Examples
 
